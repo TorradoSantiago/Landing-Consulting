@@ -2886,6 +2886,10 @@ date,series_id,source,value,frequency,unit
 2026-11-11,bcra_badlar,BCRA,22.375,D,Percent nominal annual rate
 2026-11-12,bcra_badlar,BCRA,22.125,D,Percent nominal annual rate
 2026-11-13,bcra_badlar,BCRA,22.4375,D,Percent nominal annual rate
+2026-11-16,bcra_badlar,BCRA,22.6875,D,Percent nominal annual rate
+2026-11-17,bcra_badlar,BCRA,23.25,D,Percent nominal annual rate
+2026-11-18,bcra_badlar,BCRA,22.125,D,Percent nominal annual rate
+2026-11-19,bcra_badlar,BCRA,22.625,D,Percent nominal annual rate
 2015-01-02,bcra_official_fx,BCRA,8.61,D,ARS per USD
 2015-01-05,bcra_official_fx,BCRA,8.62,D,ARS per USD
 2015-01-06,bcra_official_fx,BCRA,8.62,D,ARS per USD
@@ -5774,6 +5778,10 @@ date,series_id,source,value,frequency,unit
 2026-11-12,bcra_official_fx,BCRA,1571.79,D,ARS per USD
 2026-11-13,bcra_official_fx,BCRA,1571.8,D,ARS per USD
 2026-11-16,bcra_official_fx,BCRA,1573.65,D,ARS per USD
+2026-11-17,bcra_official_fx,BCRA,1576.4,D,ARS per USD
+2026-11-18,bcra_official_fx,BCRA,1582.68,D,ARS per USD
+2026-11-19,bcra_official_fx,BCRA,1589.35,D,ARS per USD
+2026-11-20,bcra_official_fx,BCRA,1601.32,D,ARS per USD
 2015-12-16,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
 2015-12-17,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
 2015-12-18,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
@@ -10989,3 +10997,7 @@ date,series_id,source,value,frequency,unit
 2026-11-05,bcra_reserves,BCRA,49586.0,D,USD mn
 2026-11-11,bcra_reserves,BCRA,49336.0,D,USD mn
 2026-11-12,bcra_reserves,BCRA,49073.0,D,USD mn
+2026-11-13,bcra_reserves,BCRA,49600.0,D,USD mn
+2026-11-16,bcra_reserves,BCRA,49474.0,D,USD mn
+2026-11-17,bcra_reserves,BCRA,49741.0,D,USD mn
+2026-11-18,bcra_reserves,BCRA,49553.0,D,USD mn
