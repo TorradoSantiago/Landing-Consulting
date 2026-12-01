@@ -1434,3 +1434,6 @@ date,series_id,source,value,frequency,unit
 2026-10-31,bcra_reserves,BCRA,48565.0,M,USD mn
 2026-10-31,datos_cpi_index,datos.gob.ar,12785.9321,M,Index
 2026-10-31,datos_inflation_mom,datos.gob.ar,2.17179179269599,M,Monthly percent change
+2026-11-30,bcra_badlar,BCRA,22.3984375,M,Percent nominal annual rate
+2026-11-30,bcra_official_fx,BCRA,1632.57,M,ARS per USD
+2026-11-30,bcra_reserves,BCRA,48733.0,M,USD mn

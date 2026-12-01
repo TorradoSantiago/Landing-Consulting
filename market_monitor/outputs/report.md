@@ -1,6 +1,6 @@
 # Argentina Market Monitor
 
-Run timestamp: 2026-11-23 23:30:48
+Run timestamp: 2026-12-01 01:19:13
 
 ## What changed this week
 
@@ -12,24 +12,24 @@ Run timestamp: 2026-11-23 23:30:48
 ## Latest readings
 
 - Monthly inflation: 2.17 on 2026-10-31.
-- Official USD/ARS: 1,562.04 on 2026-10-31.
+- Official USD/ARS: 1,632.57 on 2026-11-30.
 - Selected model for inflation: Naive baseline (MAE 0.41).
-- Selected model for official USD/ARS: SARIMAX (MAE 30.80).
+- Selected model for official USD/ARS: SARIMAX (MAE 32.68).
 
 ## Model outlook
 
 - Inflation forecast path: 2026-10-31: 1.93, 2026-11-30: 1.93, 2026-12-31: 1.93.
-- Official USD/ARS forecast path: 2026-11-30: 1,563.79, 2026-12-31: 1,563.92, 2027-01-31: 1,563.93.
+- Official USD/ARS forecast path: 2026-12-31: 1,638.10, 2027-01-31: 1,638.55, 2027-02-28: 1,638.59.
 
 ## Risks to the base case
 
-- Official FX monthly change last printed 1.44, which may affect short-term inflation momentum.
-- BADLAR stands at 22.62, keeping domestic rates as a key local conditioning variable.
+- Official FX monthly change last printed 4.52, which may affect short-term inflation momentum.
+- BADLAR stands at 22.40, keeping domestic rates as a key local conditioning variable.
 
 ## Global financial crime signals
 
 - OFAC SDN coverage: 19629 entries across 72 programs (published 11/23/2026).
-- UN consolidated sanctions list: 1007 total entries (generated 2026-11-22T00:00:00.942Z).
+- UN consolidated sanctions list: 1008 total entries (generated 2026-12-01T00:00:04.055Z).
 - FATF monitored jurisdictions snapshot: 22 grey-list jurisdictions and 3 high-risk jurisdictions in the verified 2026-02-13 snapshot.
 
 ## How this supports client work
