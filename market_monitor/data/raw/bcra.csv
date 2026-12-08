@@ -2895,6 +2895,10 @@ date,series_id,source,value,frequency,unit
 2026-11-25,bcra_badlar,BCRA,21.9375,D,Percent nominal annual rate
 2026-11-26,bcra_badlar,BCRA,23.0,D,Percent nominal annual rate
 2026-11-27,bcra_badlar,BCRA,22.0625,D,Percent nominal annual rate
+2026-11-30,bcra_badlar,BCRA,22.125,D,Percent nominal annual rate
+2026-12-01,bcra_badlar,BCRA,23.3125,D,Percent nominal annual rate
+2026-12-02,bcra_badlar,BCRA,22.4375,D,Percent nominal annual rate
+2026-12-03,bcra_badlar,BCRA,23.5625,D,Percent nominal annual rate
 2015-01-02,bcra_official_fx,BCRA,8.61,D,ARS per USD
 2015-01-05,bcra_official_fx,BCRA,8.62,D,ARS per USD
 2015-01-06,bcra_official_fx,BCRA,8.62,D,ARS per USD
@@ -4601,46 +4605,46 @@ date,series_id,source,value,frequency,unit
 2021-12-28,bcra_official_fx,BCRA,108.14,D,ARS per USD
 2021-12-29,bcra_official_fx,BCRA,108.16,D,ARS per USD
 2021-12-30,bcra_official_fx,BCRA,108.29,D,ARS per USD
-2022-01-03,bcra_official_fx,BCRA,108.29,D,ARS per USD
-2022-01-04,bcra_official_fx,BCRA,108.48,D,ARS per USD
-2022-01-05,bcra_official_fx,BCRA,108.61,D,ARS per USD
-2022-01-06,bcra_official_fx,BCRA,108.63,D,ARS per USD
-2022-01-07,bcra_official_fx,BCRA,108.72,D,ARS per USD
-2022-01-10,bcra_official_fx,BCRA,108.86,D,ARS per USD
-2022-01-11,bcra_official_fx,BCRA,108.96,D,ARS per USD
-2022-01-12,bcra_official_fx,BCRA,108.97,D,ARS per USD
-2022-01-13,bcra_official_fx,BCRA,109.05,D,ARS per USD
-2022-01-14,bcra_official_fx,BCRA,109.11,D,ARS per USD
-2022-01-17,bcra_official_fx,BCRA,109.21,D,ARS per USD
-2022-01-18,bcra_official_fx,BCRA,109.46,D,ARS per USD
-2022-01-19,bcra_official_fx,BCRA,109.64,D,ARS per USD
-2022-01-20,bcra_official_fx,BCRA,109.67,D,ARS per USD
-2022-01-21,bcra_official_fx,BCRA,109.71,D,ARS per USD
-2022-01-24,bcra_official_fx,BCRA,109.79,D,ARS per USD
-2022-01-25,bcra_official_fx,BCRA,110.08,D,ARS per USD
-2022-01-26,bcra_official_fx,BCRA,110.11,D,ARS per USD
-2022-01-27,bcra_official_fx,BCRA,110.15,D,ARS per USD
-2022-01-28,bcra_official_fx,BCRA,110.5,D,ARS per USD
-2022-01-31,bcra_official_fx,BCRA,110.68,D,ARS per USD
-2022-02-01,bcra_official_fx,BCRA,110.71,D,ARS per USD
-2022-02-02,bcra_official_fx,BCRA,110.75,D,ARS per USD
+2022-01-03,bcra_official_fx,BCRA,108.48,D,ARS per USD
+2022-01-04,bcra_official_fx,BCRA,108.61,D,ARS per USD
+2022-01-05,bcra_official_fx,BCRA,108.63,D,ARS per USD
+2022-01-06,bcra_official_fx,BCRA,108.72,D,ARS per USD
+2022-01-07,bcra_official_fx,BCRA,108.86,D,ARS per USD
+2022-01-10,bcra_official_fx,BCRA,108.96,D,ARS per USD
+2022-01-11,bcra_official_fx,BCRA,108.97,D,ARS per USD
+2022-01-12,bcra_official_fx,BCRA,109.05,D,ARS per USD
+2022-01-13,bcra_official_fx,BCRA,109.11,D,ARS per USD
+2022-01-14,bcra_official_fx,BCRA,109.21,D,ARS per USD
+2022-01-17,bcra_official_fx,BCRA,109.46,D,ARS per USD
+2022-01-18,bcra_official_fx,BCRA,109.64,D,ARS per USD
+2022-01-19,bcra_official_fx,BCRA,109.67,D,ARS per USD
+2022-01-20,bcra_official_fx,BCRA,109.71,D,ARS per USD
+2022-01-21,bcra_official_fx,BCRA,109.79,D,ARS per USD
+2022-01-24,bcra_official_fx,BCRA,110.08,D,ARS per USD
+2022-01-25,bcra_official_fx,BCRA,110.11,D,ARS per USD
+2022-01-26,bcra_official_fx,BCRA,110.15,D,ARS per USD
+2022-01-27,bcra_official_fx,BCRA,110.5,D,ARS per USD
+2022-01-28,bcra_official_fx,BCRA,110.68,D,ARS per USD
+2022-01-31,bcra_official_fx,BCRA,110.71,D,ARS per USD
+2022-02-01,bcra_official_fx,BCRA,110.75,D,ARS per USD
+2022-02-02,bcra_official_fx,BCRA,110.92,D,ARS per USD
 2022-02-03,bcra_official_fx,BCRA,110.92,D,ARS per USD
-2022-02-04,bcra_official_fx,BCRA,110.92,D,ARS per USD
-2022-02-07,bcra_official_fx,BCRA,111.37,D,ARS per USD
-2022-02-08,bcra_official_fx,BCRA,111.46,D,ARS per USD
-2022-02-09,bcra_official_fx,BCRA,111.49,D,ARS per USD
-2022-02-10,bcra_official_fx,BCRA,111.52,D,ARS per USD
-2022-02-11,bcra_official_fx,BCRA,111.59,D,ARS per USD
-2022-02-14,bcra_official_fx,BCRA,111.67,D,ARS per USD
-2022-02-15,bcra_official_fx,BCRA,112.01,D,ARS per USD
-2022-02-16,bcra_official_fx,BCRA,112.17,D,ARS per USD
-2022-02-17,bcra_official_fx,BCRA,112.21,D,ARS per USD
-2022-02-18,bcra_official_fx,BCRA,112.24,D,ARS per USD
-2022-02-21,bcra_official_fx,BCRA,112.48,D,ARS per USD
-2022-02-22,bcra_official_fx,BCRA,112.71,D,ARS per USD
-2022-02-23,bcra_official_fx,BCRA,112.8,D,ARS per USD
-2022-02-24,bcra_official_fx,BCRA,112.83,D,ARS per USD
-2022-02-25,bcra_official_fx,BCRA,112.89,D,ARS per USD
+2022-02-04,bcra_official_fx,BCRA,111.37,D,ARS per USD
+2022-02-07,bcra_official_fx,BCRA,111.46,D,ARS per USD
+2022-02-08,bcra_official_fx,BCRA,111.49,D,ARS per USD
+2022-02-09,bcra_official_fx,BCRA,111.52,D,ARS per USD
+2022-02-10,bcra_official_fx,BCRA,111.59,D,ARS per USD
+2022-02-11,bcra_official_fx,BCRA,111.67,D,ARS per USD
+2022-02-14,bcra_official_fx,BCRA,112.01,D,ARS per USD
+2022-02-15,bcra_official_fx,BCRA,112.17,D,ARS per USD
+2022-02-16,bcra_official_fx,BCRA,112.21,D,ARS per USD
+2022-02-17,bcra_official_fx,BCRA,112.24,D,ARS per USD
+2022-02-18,bcra_official_fx,BCRA,112.48,D,ARS per USD
+2022-02-21,bcra_official_fx,BCRA,112.71,D,ARS per USD
+2022-02-22,bcra_official_fx,BCRA,112.8,D,ARS per USD
+2022-02-23,bcra_official_fx,BCRA,112.83,D,ARS per USD
+2022-02-24,bcra_official_fx,BCRA,112.89,D,ARS per USD
+2022-02-25,bcra_official_fx,BCRA,112.95,D,ARS per USD
 2022-03-02,bcra_official_fx,BCRA,113.33,D,ARS per USD
 2022-03-03,bcra_official_fx,BCRA,113.48,D,ARS per USD
 2022-03-04,bcra_official_fx,BCRA,113.69,D,ARS per USD
@@ -5792,6 +5796,10 @@ date,series_id,source,value,frequency,unit
 2026-11-26,bcra_official_fx,BCRA,1628.75,D,ARS per USD
 2026-11-27,bcra_official_fx,BCRA,1628.21,D,ARS per USD
 2026-11-30,bcra_official_fx,BCRA,1632.57,D,ARS per USD
+2026-12-01,bcra_official_fx,BCRA,1641.58,D,ARS per USD
+2026-12-02,bcra_official_fx,BCRA,1643.53,D,ARS per USD
+2026-12-03,bcra_official_fx,BCRA,1641.17,D,ARS per USD
+2026-12-04,bcra_official_fx,BCRA,1643.94,D,ARS per USD
 2015-12-16,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
 2015-12-17,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
 2015-12-18,bcra_policy_rate,BCRA,38.0,D,Percent nominal annual rate
@@ -11016,3 +11024,7 @@ date,series_id,source,value,frequency,unit
 2026-11-24,bcra_reserves,BCRA,48819.0,D,USD mn
 2026-11-25,bcra_reserves,BCRA,48748.0,D,USD mn
 2026-11-26,bcra_reserves,BCRA,48733.0,D,USD mn
+2026-11-27,bcra_reserves,BCRA,48706.0,D,USD mn
+2026-11-30,bcra_reserves,BCRA,47434.0,D,USD mn
+2026-12-01,bcra_reserves,BCRA,49371.0,D,USD mn
+2026-12-02,bcra_reserves,BCRA,48805.0,D,USD mn

@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-12-01T01:19:13+00:00",
+  "run_timestamp": "2026-12-08T01:28:33+00:00",
   "targets": [
     "datos_inflation_mom",
     "bcra_official_fx"
@@ -7,7 +7,7 @@
   "latest_observations": {
     "bcra_badlar": {
       "date": "2026-11-30",
-      "value": 22.3984375
+      "value": 22.38235294117647
     },
     "bcra_official_fx": {
       "date": "2026-11-30",
@@ -19,7 +19,7 @@
     },
     "bcra_reserves": {
       "date": "2026-11-30",
-      "value": 48733.0
+      "value": 47434.0
     },
     "datos_cpi_index": {
       "date": "2026-10-31",
@@ -47,7 +47,7 @@
     },
     "bcra_reserves_mom": {
       "date": "2026-11-30",
-      "value": 0.3459281375476131
+      "value": -2.328837640275916
     },
     "datos_emae_mom": {
       "date": "2026-08-31",
@@ -116,8 +116,8 @@
         "n_test_points": 24
       },
       "sarimax": {
-        "mae": 0.7466944441878125,
-        "rmse": 0.939705386668234,
+        "mae": 0.7466936972566077,
+        "rmse": 0.9397038893903102,
         "n_test_points": 24
       }
     },
@@ -133,8 +133,8 @@
         "n_test_points": 24
       },
       "sarimax": {
-        "mae": 32.677875205121545,
-        "rmse": 48.52049034703323,
+        "mae": 32.677847133201446,
+        "rmse": 48.520474769087265,
         "n_test_points": 24
       }
     }
@@ -170,8 +170,8 @@
       "display_name": "Official USD/ARS",
       "name": "sarimax",
       "label": "SARIMAX",
-      "mae": 32.677875205121545,
-      "rmse": 48.52049034703323,
+      "mae": 32.677847133201446,
+      "rmse": 48.520474769087265,
       "used_exog": [
         "datos_inflation_mom_lag1",
         "bcra_badlar_lag1",
@@ -180,15 +180,15 @@
       "forecast": [
         {
           "date": "2026-12-31",
-          "value": 1638.0955047005423
+          "value": 1638.095684725485
         },
         {
           "date": "2027-01-31",
-          "value": 1638.5528988663814
+          "value": 1638.5531081318702
         },
         {
           "date": "2027-02-28",
-          "value": 1638.590761366602
+          "value": 1638.59097423953
         }
       ]
     }
@@ -196,16 +196,16 @@
   "financial_crime": {
     "sanctions": {
       "ofac": {
-        "entries": 19629,
+        "entries": 19567,
         "programs": 72,
-        "published_on": "11/23/2026",
+        "published_on": "12/07/2026",
         "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML"
       },
       "un": {
         "individuals": 733,
         "entities": 275,
         "total": 1008,
-        "generated_at": "2026-12-01T00:00:04.055Z",
+        "generated_at": "2026-12-08T00:00:05.044Z",
         "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml"
       }
     },
@@ -294,14 +294,14 @@
     {
       "source": "bcra",
       "status": "live",
-      "rows": 11017,
+      "rows": 11029,
       "note": "Fetched from live public API."
     },
     {
       "source": "datos_gob_ar",
-      "status": "live",
+      "status": "fallback",
       "rows": 509,
-      "note": "Fetched from live public API."
+      "note": "Loaded previous snapshot after fetch error: 521 Server Error: <none> for url: https://apis.datos.gob.ar/series/api/series?ids=145.3_INGNACUAL_DICI_M_38%2C148.3_INIVELNAL_DICI_M_26%2C143.3_NO_PR_2004_A_31&limit=5000"
     },
     {
       "source": "fred",
