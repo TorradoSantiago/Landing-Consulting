@@ -1,6 +1,6 @@
 # Argentina Market Monitor
 
-Run timestamp: 2026-12-08 01:28:33
+Run timestamp: 2026-12-15 09:39:32
 
 ## What changed this week
 
@@ -28,8 +28,8 @@ Run timestamp: 2026-12-08 01:28:33
 
 ## Global financial crime signals
 
-- OFAC SDN coverage: 19567 entries across 72 programs (published 12/07/2026).
-- UN consolidated sanctions list: 1008 total entries (generated 2026-12-08T00:00:05.044Z).
+- OFAC SDN coverage: 19635 entries across 72 programs (published 12/10/2026).
+- UN consolidated sanctions list: 1008 total entries (generated 2026-12-15T00:00:04.806Z).
 - FATF monitored jurisdictions snapshot: 22 grey-list jurisdictions and 3 high-risk jurisdictions in the verified 2026-02-13 snapshot.
 
 ## How this supports client work
